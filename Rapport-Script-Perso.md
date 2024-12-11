@@ -49,6 +49,8 @@
 
 * je lui est demander de faire un rapport sur les fonctionaliter SMART (pour le moment je n'ai pas encore trop regarder voir pour la suite+revoir la class+crée les specs etc...)
 
+* je lui est demander de générer un fichier csv pour pouvoir tester le programme
+
 # Programme:
 
 
