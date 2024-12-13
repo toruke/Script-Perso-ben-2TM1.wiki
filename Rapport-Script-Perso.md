@@ -201,5 +201,33 @@ if __name__ == "__main__":
             print(f"Erreur lors du chargement des fichiers : {e}")
 ```
 * utilisation d'un try except avec le except si il y a une erreur dans le try va lever une erreur et executer se qu'il y a dans le except 
-* 
+* la ligne all_files permet de contenir une liste de chemins complets vers tous les fichiers CSV du dossier entré dans le parametre de la methode
+* la ligne dataframes crée une liste en DataFrames(donc ligne et colonne) contenant les données de tous les fichiers CSV .
+* consolide tout les fichiers ensemble pour crée une seul grande DataFrame aussi on utilise `ignore_index=True` pour évité les doublons puis on stocke le DataFrame consolidé dans l'attribut self.data
+* on affiche un message pour montré qu'il n'y a pas eu d'erreur
+
+### Methode __search__ :
+```python
+    def search(self, column, value):
+        """Recherche dans les données consolidées.
+
+        PRE:
+            - `column` est une chaîne correspondant au nom d'une colonne existante dans `self.data`.
+            - `value` est une chaîne représentant la valeur à rechercher dans la colonne.
+
+        POST:
+            - Affiche les lignes du DataFrame `self.data` où la valeur recherchée est présente (sans respecter la casse).
+            - Si la colonne n'existe pas, un message d'erreur est affiché.
+            - Si aucune correspondance n'est trouvée, un DataFrame vide est affiché.
+        """
+        try:
+            results = self.data[self.data[column].astype(str).str.contains(value, case=False, na=False)]
+            print(results)
+        except KeyError:
+            print(f"La colonne '{column}' n'existe pas dans les données.")
+        except Exception as e:
+            print(f"Erreur lors de la recherche : {e}")
+```
+*
+
 # Vidéo de démonstration :
