@@ -160,9 +160,9 @@ if __name__ == "__main__":
             print("Choix invalide. Veuillez réessayer.")
 
 ```
-## regardon point par point chaque méthode :
+## Regardon point par point chaque méthode :
 
-* voici la methode __\_\_init\_\___ elle va initialiser les différente instance de la class
+### Methode __\_\_init\_\___ :
 
 ```python
     def __init__(self):
@@ -172,6 +172,32 @@ if __name__ == "__main__":
             POST: Initialise un objet `StockManager` avec un attribut `data` sous forme d'un DataFrame vide.
             """
         self.data = pd.DataFrame()
+```
+
+* elle va initialiser les différente instance de la class StockManager
+* ici pd.DataFrame() crée une table de données en deux dimension lignes et colonnes. elle est initaliser dans self.data et est vide.
+
+### Methode __load_files__
+```python
+    def load_files(self, folder_path):
+        """Charge tous les fichiers CSV d'un dossier dans une seule base de données.
+
+    PRE:
+        - `folder_path` est une chaîne de caractères représentant un chemin valide vers un dossier contenant des fichiers CSV.
+        - Les fichiers CSV doivent avoir un format correct (colonnes compatibles).
+
+    POST:
+        - Les fichiers CSV sont concaténés en un seul DataFrame stocké dans `self.data`.
+        - Un message de succès est affiché.
+        - En cas d'erreur (dossier inexistant, fichiers absents ou illisibles), une exception est levée et un message d'erreur est affiché.
+        """
+        try:
+            all_files = [os.path.join(folder_path, f) for f in os.listdir(folder_path) if f.endswith('.csv')]
+            dataframes = [pd.read_csv(file) for file in all_files]
+            self.data = pd.concat(dataframes, ignore_index=True)
+            print("Tous les fichiers ont été consolidés avec succès.")
+        except Exception as e:
+            print(f"Erreur lors du chargement des fichiers : {e}")
 ```
 
 # Vidéo de démonstration :
