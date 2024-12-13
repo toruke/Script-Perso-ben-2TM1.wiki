@@ -51,6 +51,7 @@
 
 * je lui est demander de générer un fichier csv pour pouvoir tester le programme :
 
+* pour bien montrer que j'ai compris le code j'ai demander a chatgpt d'expliquer methode par methode en fesant l'exercice d'interpréter moi-même se qu'il me dit 
 
 # Programme:
 
@@ -177,7 +178,7 @@ if __name__ == "__main__":
 * elle va initialiser les différente instance de la class StockManager
 * ici pd.DataFrame() crée une table de données en deux dimension lignes et colonnes. elle est initaliser dans self.data et est vide.
 
-### Methode __load_files__
+### Methode __load_files__ :
 ```python
     def load_files(self, folder_path):
         """Charge tous les fichiers CSV d'un dossier dans une seule base de données.
@@ -199,5 +200,6 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"Erreur lors du chargement des fichiers : {e}")
 ```
-
+* utilisation d'un try except avec le except si il y a une erreur dans le try va lever une erreur et executer se qu'il y a dans le except 
+* 
 # Vidéo de démonstration :
