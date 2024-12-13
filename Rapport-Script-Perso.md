@@ -167,11 +167,6 @@ if __name__ == "__main__":
 
 ```python
     def __init__(self):
-        """Initialise un gestionnaire de stocks.
-
-            PRE: Aucune.
-            POST: Initialise un objet `StockManager` avec un attribut `data` sous forme d'un DataFrame vide.
-            """
         self.data = pd.DataFrame()
 ```
 
@@ -181,17 +176,6 @@ if __name__ == "__main__":
 ### Methode __load_files__ :
 ```python
     def load_files(self, folder_path):
-        """Charge tous les fichiers CSV d'un dossier dans une seule base de données.
-
-    PRE:
-        - `folder_path` est une chaîne de caractères représentant un chemin valide vers un dossier contenant des fichiers CSV.
-        - Les fichiers CSV doivent avoir un format correct (colonnes compatibles).
-
-    POST:
-        - Les fichiers CSV sont concaténés en un seul DataFrame stocké dans `self.data`.
-        - Un message de succès est affiché.
-        - En cas d'erreur (dossier inexistant, fichiers absents ou illisibles), une exception est levée et un message d'erreur est affiché.
-        """
         try:
             all_files = [os.path.join(folder_path, f) for f in os.listdir(folder_path) if f.endswith('.csv')]
             dataframes = [pd.read_csv(file) for file in all_files]
@@ -209,17 +193,6 @@ if __name__ == "__main__":
 ### Methode __search__ :
 ```python
     def search(self, column, value):
-        """Recherche dans les données consolidées.
-
-        PRE:
-            - `column` est une chaîne correspondant au nom d'une colonne existante dans `self.data`.
-            - `value` est une chaîne représentant la valeur à rechercher dans la colonne.
-
-        POST:
-            - Affiche les lignes du DataFrame `self.data` où la valeur recherchée est présente (sans respecter la casse).
-            - Si la colonne n'existe pas, un message d'erreur est affiché.
-            - Si aucune correspondance n'est trouvée, un DataFrame vide est affiché.
-        """
         try:
             results = self.data[self.data[column].astype(str).str.contains(value, case=False, na=False)]
             print(results)
@@ -228,6 +201,7 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"Erreur lors de la recherche : {e}")
 ```
-*
+* encore une fois try except avec une petit suptilité en plus ici KeyError s'affiche si la column n'existe pas dans le DataFrame self.data. et sinon renvoie l'erreur générique Exception as e
+* on va donc essayer de le bloc try
 
 # Vidéo de démonstration :
