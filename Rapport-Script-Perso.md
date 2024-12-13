@@ -41,7 +41,7 @@
     * Pertinent : Prévient les pertes de données en cas d'erreur ou de panne.
     * Délimité dans le temps : Sauvegarde une base de 100 000 lignes en moins de 10 secondes.
 
-
+![Capture d’écran du 2024-12-13 14-05-25](https://github.com/user-attachments/assets/44c02573-248e-4f48-bf20-758f2dcf6b66)
 
 ## Rapport sur l’utilisation des outils d’IA :
 
@@ -54,7 +54,8 @@
 
 # Programme:
 
-Voici le code généré par l'ia chatgpt
+Voici le code généré par l'ia chatgpt :
+
 ```python
 import os
 import pandas as pd
@@ -158,6 +159,19 @@ if __name__ == "__main__":
         else:
             print("Choix invalide. Veuillez réessayer.")
 
+```
+## regardon point par point chaque méthode :
+
+* voici la methode __\_\_init\_\___ elle va initialiser les différente instance de la class
+
+```python
+    def __init__(self):
+        """Initialise un gestionnaire de stocks.
+
+            PRE: Aucune.
+            POST: Initialise un objet `StockManager` avec un attribut `data` sous forme d'un DataFrame vide.
+            """
+        self.data = pd.DataFrame()
 ```
 
 # Vidéo de démonstration :
