@@ -202,6 +202,21 @@ if __name__ == "__main__":
             print(f"Erreur lors de la recherche : {e}")
 ```
 * encore une fois try except avec une petit suptilité en plus ici KeyError s'affiche si la column n'existe pas dans le DataFrame self.data. et sinon renvoie l'erreur générique Exception as e
-* on va donc essayer de le bloc try
+* la méthode prend 2 parametre le premier column qui va donnée le nom de la colonne choisi et value la valeur a rechercher dans la colone et affiche le résultat dans la console
+
+### Methode __generate_report__ :
+```python
+    def generate_report(self, output_path):
+        try:
+            summary = self.data.groupby('Catégorie').agg({
+                'Quantité': 'sum',
+                'Prix Unitaire': 'mean'
+            }).reset_index()
+            summary.to_csv(output_path, index=False)
+            print(f"Rapport généré : {output_path}")
+        except Exception as e:
+            print(f"Erreur lors de la génération du rapport : {e}")
+```
+
 
 # Vidéo de démonstration :
