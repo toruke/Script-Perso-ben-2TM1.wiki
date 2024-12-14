@@ -1,5 +1,5 @@
 # Documentation :
-## Fonctionnalité :
+## Fonctionnalité SMART:
 
 1. Charger les fichiers CSV depuis un dossier
 
