@@ -1,5 +1,5 @@
 
-# explication de la classe:
+# Explication de la classe:
 
 Voici le code généré par l'ia chatgpt :
 
