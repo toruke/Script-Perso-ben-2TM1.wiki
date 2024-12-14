@@ -8,3 +8,5 @@
 * je lui est demander de générer un fichier csv pour pouvoir tester le programme :
 
 * pour bien montrer que j'ai compris le code j'ai demander a chatgpt d'expliquer methode par methode en fesant l'exercice d'interpréter moi-même se qu'il me dit 
+
+* j'ai demander a claud une autre ia de générer les test unitaire
