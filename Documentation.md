@@ -41,18 +41,4 @@
     * Pertinent : Prévient les pertes de données en cas d'erreur ou de panne.
     * Délimité dans le temps : Sauvegarde une base de 100 000 lignes en moins de 10 secondes.
 
-![Capture d’écran du 2024-12-13 14-05-25](https://github.com/user-attachments/assets/44c02573-248e-4f48-bf20-758f2dcf6b66)
-
-## Rapport sur l’utilisation des outils d’IA :
-
-* J’ai commencer directement avec chatgpt en lui demandant de me générer un code avec tout les explications donnée et lui précisant que c’était pour un cours de programmation il ma donc générer tout le code du premier commits que j’ai passer en revue pour voir et comprend se qu’il a générer.
-
-* je lui est demander de faire un rapport sur les fonctionaliter SMART (pour le moment je n'ai pas encore trop regarder voir pour la suite+revoir la class+crée les specs etc...)
-
-* je lui est demander de générer un fichier csv pour pouvoir tester le programme :
-
-* pour bien montrer que j'ai compris le code j'ai demander a chatgpt d'expliquer methode par methode en fesant l'exercice d'interpréter moi-même se qu'il me dit 
-
-
-
 # Vidéo de démonstration :
