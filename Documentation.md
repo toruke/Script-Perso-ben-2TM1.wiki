@@ -42,3 +42,5 @@
     * Délimité dans le temps : Sauvegarde une base de 100 000 lignes en moins de 10 secondes.
 
 # Vidéo de démonstration :
+[Capture vidéo du 2024-12-14 15-48-34.webm](https://github.com/user-attachments/assets/59ff34c0-c6b9-414d-96f2-7e401d775cc6)
+
