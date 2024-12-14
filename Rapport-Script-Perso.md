@@ -217,6 +217,8 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"Erreur lors de la génération du rapport : {e}")
 ```
+* summary va regrouper les données du DataFrame par la colonne Catégorie. et va regrouper tout les mêmes catégorie ensemble
+* on demande a l'utilisateur d'entrer le chemin vers le rapport csv ici on nomme le fichier 
 
 
 # Vidéo de démonstration :
